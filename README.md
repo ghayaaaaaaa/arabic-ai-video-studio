@@ -43,3 +43,7 @@ Uploaded media, generated outputs, local databases, QA screenshots, logs, and pr
 ## Verification and licensing
 
 No build or automated-test result is claimed for this portfolio release. No license file is supplied.
+
+## Source archive
+
+Download the complete Flutter and FastAPI source package: [arabic-ai-video-studio.zip](./arabic-ai-video-studio.zip).
